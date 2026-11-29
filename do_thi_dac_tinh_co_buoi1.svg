@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" style="background:#FFFFFF;font-family:Arial,Helvetica,sans-serif;">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111827"/></marker>
+</defs>
+<rect x="0" y="0" width="1400" height="900" fill="#FFFFFF"/>
+<text x="700.0" y="38" text-anchor="middle" font-size="20" font-weight="bold" fill="#111827">ĐẶC TÍNH CƠ THỰC NGHIỆM ĐỘNG CƠ ĐIỆN MỘT CHIỀU KÍCH TỪ ĐỘC LẬP M1 (BUỔI 1)</text>
+<text x="700.0" y="60" text-anchor="middle" font-size="13" fill="#4B5563">Đường thẳng hồi quy tuyến tính ω = f(M) từ số liệu đo thực nghiệm (Pđm = 2,2 kW; Uđm = 220 V; nđm = 1800 v/p)</text>
+<rect x="90.0" y="85.0" width="403.4" height="730.0" fill="#F5F3FF" opacity="0.45"/>
+<rect x="493.4" y="85.0" width="851.6" height="730.0" fill="#F9FAFB" opacity="0.5"/>
+<line x1="101.21" y1="85.0" x2="101.21" y2="815.0" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="157.23" y1="85.0" x2="157.23" y2="815.0" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="213.26" y1="85.0" x2="213.26" y2="815.0" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="269.29" y1="85.0" x2="269.29" y2="815.0" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="325.31" y1="85.0" x2="325.31" y2="815.0" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="381.34" y1="85.0" x2="381.34" y2="815.0" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="437.37" y1="85.0" x2="437.37" y2="815.0" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="493.39" y1="85.0" x2="493.39" y2="815.0" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="549.42" y1="85.0" x2="549.42" y2="815.0" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="605.45" y1="85.0" x2="605.45" y2="815.0" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="661.47" y1="85.0" x2="661.47" y2="815.0" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="717.50" y1="85.0" x2="717.50" y2="815.0" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="773.53" y1="85.0" x2="773.53" y2="815.0" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="829.55" y1="85.0" x2="829.55" y2="815.0" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="885.58" y1="85.0" x2="885.58" y2="815.0" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="941.61" y1="85.0" x2="941.61" y2="815.0" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="997.63" y1="85.0" x2="997.63" y2="815.0" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="1053.66" y1="85.0" x2="1053.66" y2="815.0" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="1109.69" y1="85.0" x2="1109.69" y2="815.0" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="1165.71" y1="85.0" x2="1165.71" y2="815.0" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="1221.74" y1="85.0" x2="1221.74" y2="815.0" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="1277.77" y1="85.0" x2="1277.77" y2="815.0" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="1333.79" y1="85.0" x2="1333.79" y2="815.0" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="90.0" y1="815.00" x2="1345.0" y2="815.00" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="90.0" y1="780.24" x2="1345.0" y2="780.24" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="90.0" y1="745.48" x2="1345.0" y2="745.48" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="90.0" y1="710.71" x2="1345.0" y2="710.71" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="90.0" y1="675.95" x2="1345.0" y2="675.95" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="90.0" y1="641.19" x2="1345.0" y2="641.19" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="90.0" y1="606.43" x2="1345.0" y2="606.43" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="90.0" y1="571.67" x2="1345.0" y2="571.67" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="90.0" y1="536.90" x2="1345.0" y2="536.90" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="90.0" y1="502.14" x2="1345.0" y2="502.14" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="90.0" y1="467.38" x2="1345.0" y2="467.38" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="90.0" y1="432.62" x2="1345.0" y2="432.62" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="90.0" y1="397.86" x2="1345.0" y2="397.86" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="90.0" y1="363.10" x2="1345.0" y2="363.10" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="90.0" y1="328.33" x2="1345.0" y2="328.33" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="90.0" y1="293.57" x2="1345.0" y2="293.57" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="90.0" y1="258.81" x2="1345.0" y2="258.81" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="90.0" y1="224.05" x2="1345.0" y2="224.05" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="90.0" y1="189.29" x2="1345.0" y2="189.29" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="90.0" y1="154.52" x2="1345.0" y2="154.52" stroke="#EEF0F3" stroke-width="0.7"/>
+<line x1="90.0" y1="119.76" x2="1345.0" y2="119.76" stroke="#D1D5DB" stroke-width="1.0"/>
+<line x1="90.0" y1="85.00" x2="1345.0" y2="85.00" stroke="#EEF0F3" stroke-width="0.7"/>
+<rect x="90.0" y="85.0" width="1255.0" height="730.0" fill="none" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="90.0" y1="815.0" x2="1359.0" y2="815.0" stroke="#111827" stroke-width="2.0" marker-end="url(#arrow)"/>
+<line x1="493.39" y1="815.0" x2="493.39" y2="69.0" stroke="#111827" stroke-width="2.0" marker-end="url(#arrow)"/>
+<line x1="157.23" y1="811.0" x2="157.23" y2="820.0" stroke="#111827" stroke-width="1.3"/>
+<text x="157.23" y="837.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F2937">-3</text>
+<line x1="269.29" y1="811.0" x2="269.29" y2="820.0" stroke="#111827" stroke-width="1.3"/>
+<text x="269.29" y="837.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F2937">-2</text>
+<line x1="381.34" y1="811.0" x2="381.34" y2="820.0" stroke="#111827" stroke-width="1.3"/>
+<text x="381.34" y="837.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F2937">-1</text>
+<line x1="493.39" y1="811.0" x2="493.39" y2="820.0" stroke="#111827" stroke-width="1.3"/>
+<text x="493.39" y="837.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F2937">0</text>
+<line x1="605.45" y1="811.0" x2="605.45" y2="820.0" stroke="#111827" stroke-width="1.3"/>
+<text x="605.45" y="837.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F2937">1</text>
+<line x1="717.50" y1="811.0" x2="717.50" y2="820.0" stroke="#111827" stroke-width="1.3"/>
+<text x="717.50" y="837.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F2937">2</text>
+<line x1="829.55" y1="811.0" x2="829.55" y2="820.0" stroke="#111827" stroke-width="1.3"/>
+<text x="829.55" y="837.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F2937">3</text>
+<line x1="941.61" y1="811.0" x2="941.61" y2="820.0" stroke="#111827" stroke-width="1.3"/>
+<text x="941.61" y="837.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F2937">4</text>
+<line x1="1053.66" y1="811.0" x2="1053.66" y2="820.0" stroke="#111827" stroke-width="1.3"/>
+<text x="1053.66" y="837.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F2937">5</text>
+<line x1="1165.71" y1="811.0" x2="1165.71" y2="820.0" stroke="#111827" stroke-width="1.3"/>
+<text x="1165.71" y="837.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F2937">6</text>
+<line x1="1277.77" y1="811.0" x2="1277.77" y2="820.0" stroke="#111827" stroke-width="1.3"/>
+<text x="1277.77" y="837.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F2937">7</text>
+<line x1="488.39" y1="745.48" x2="498.39" y2="745.48" stroke="#111827" stroke-width="1.3"/>
+<text x="483.39" y="749.98" text-anchor="end" font-size="12.5" font-weight="bold" fill="#1F2937">20</text>
+<line x1="488.39" y1="675.95" x2="498.39" y2="675.95" stroke="#111827" stroke-width="1.3"/>
+<text x="483.39" y="680.45" text-anchor="end" font-size="12.5" font-weight="bold" fill="#1F2937">40</text>
+<line x1="488.39" y1="606.43" x2="498.39" y2="606.43" stroke="#111827" stroke-width="1.3"/>
+<text x="483.39" y="610.93" text-anchor="end" font-size="12.5" font-weight="bold" fill="#1F2937">60</text>
+<line x1="488.39" y1="536.90" x2="498.39" y2="536.90" stroke="#111827" stroke-width="1.3"/>
+<text x="483.39" y="541.40" text-anchor="end" font-size="12.5" font-weight="bold" fill="#1F2937">80</text>
+<line x1="488.39" y1="467.38" x2="498.39" y2="467.38" stroke="#111827" stroke-width="1.3"/>
+<text x="483.39" y="471.88" text-anchor="end" font-size="12.5" font-weight="bold" fill="#1F2937">100</text>
+<line x1="488.39" y1="397.86" x2="498.39" y2="397.86" stroke="#111827" stroke-width="1.3"/>
+<text x="483.39" y="402.36" text-anchor="end" font-size="12.5" font-weight="bold" fill="#1F2937">120</text>
+<line x1="488.39" y1="328.33" x2="498.39" y2="328.33" stroke="#111827" stroke-width="1.3"/>
+<text x="483.39" y="332.83" text-anchor="end" font-size="12.5" font-weight="bold" fill="#1F2937">140</text>
+<line x1="488.39" y1="258.81" x2="498.39" y2="258.81" stroke="#111827" stroke-width="1.3"/>
+<text x="483.39" y="263.31" text-anchor="end" font-size="12.5" font-weight="bold" fill="#1F2937">160</text>
+<line x1="488.39" y1="189.29" x2="498.39" y2="189.29" stroke="#111827" stroke-width="1.3"/>
+<text x="483.39" y="193.79" text-anchor="end" font-size="12.5" font-weight="bold" fill="#1F2937">180</text>
+<line x1="488.39" y1="119.76" x2="498.39" y2="119.76" stroke="#111827" stroke-width="1.3"/>
+<text x="483.39" y="124.26" text-anchor="end" font-size="12.5" font-weight="bold" fill="#1F2937">200</text>
+<text x="1357.0" y="839.0" text-anchor="end" font-size="14.5" font-weight="bold" fill="#111827">M (N·m)</text>
+<text x="505.39" y="79.0" text-anchor="start" font-size="15" font-weight="bold" fill="#111827">ω (rad/s)</text>
+<text x="291.7" y="111.0" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#5B21B6">Góc phần tư II</text>
+<text x="291.7" y="129.0" text-anchor="middle" font-size="12" fill="#6D28D9">(Hãm động năng: M &lt; 0, ω &gt; 0)</text>
+<text x="986.4" y="111.0" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#374151">Góc phần tư I (Chế độ động cơ: M &gt; 0, ω &gt; 0)</text>
+<line x1="493.39" y1="186.96" x2="1190.81" y2="227.00" stroke="#111827" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="493.39" y1="173.63" x2="1120.89" y2="212.51" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="493.39" y1="150.99" x2="1050.97" y2="185.50" stroke="#0891B2" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="493.39" y1="264.20" x2="1190.81" y2="297.54" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="493.39" y1="317.70" x2="1190.81" y2="356.14" stroke="#65A30D" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="493.39" y1="204.65" x2="1190.81" y2="494.10" stroke="#D97706" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="493.39" y1="232.60" x2="842.10" y2="518.34" stroke="#DC2626" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="144.68" y1="289.09" x2="493.39" y2="815.00" stroke="#7C3AED" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="493.39" cy="184.19" r="4.2" fill="#111827" stroke="#FFFFFF" stroke-width="1.3"/>
+<circle cx="667.75" cy="198.75" r="4.2" fill="#111827" stroke="#FFFFFF" stroke-width="1.3"/>
+<circle cx="842.10" cy="210.04" r="4.2" fill="#111827" stroke="#FFFFFF" stroke-width="1.3"/>
+<circle cx="1016.46" cy="216.58" r="4.2" fill="#111827" stroke="#FFFFFF" stroke-width="1.3"/>
+<circle cx="1190.81" cy="225.32" r="4.2" fill="#111827" stroke="#FFFFFF" stroke-width="1.3"/>
+<rect x="489.59" y="165.47" width="7.6" height="7.6" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.3"/>
+<rect x="646.47" y="183.30" width="7.6" height="7.6" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.3"/>
+<rect x="803.34" y="190.95" width="7.6" height="7.6" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.3"/>
+<rect x="960.22" y="201.87" width="7.6" height="7.6" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.3"/>
+<rect x="1117.09" y="204.78" width="7.6" height="7.6" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.3"/>
+<polygon points="493.39,143.88 498.39,148.88 493.39,153.88 488.39,148.88" fill="#0891B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="632.79,154.07 637.79,159.07 632.79,164.07 627.79,159.07" fill="#0891B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="772.18,167.54 777.18,172.54 772.18,177.54 767.18,172.54" fill="#0891B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="911.58,173.37 916.58,178.37 911.58,183.37 906.58,178.37" fill="#0891B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="1050.97,177.37 1055.97,182.37 1050.97,187.37 1045.97,182.37" fill="#0891B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="493.39,261.45 497.99,270.25 488.79,270.25" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="667.75,262.91 672.35,271.71 663.15,271.71" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="842.10,277.83 846.70,286.63 837.50,286.63" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="1016.46,285.11 1021.06,293.91 1011.86,293.91" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="1190.81,292.03 1195.41,300.83 1186.21,300.83" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="493.39" cy="316.68" r="4.2" fill="#65A30D" stroke="#FFFFFF" stroke-width="1.3"/>
+<circle cx="667.75" cy="328.33" r="4.2" fill="#65A30D" stroke="#FFFFFF" stroke-width="1.3"/>
+<circle cx="842.10" cy="337.07" r="4.2" fill="#65A30D" stroke="#FFFFFF" stroke-width="1.3"/>
+<circle cx="1016.46" cy="347.26" r="4.2" fill="#65A30D" stroke="#FFFFFF" stroke-width="1.3"/>
+<circle cx="1190.81" cy="355.27" r="4.2" fill="#65A30D" stroke="#FFFFFF" stroke-width="1.3"/>
+<rect x="489.59" y="217.88" width="7.6" height="7.6" fill="#D97706" stroke="#FFFFFF" stroke-width="1.3"/>
+<rect x="663.95" y="261.56" width="7.6" height="7.6" fill="#D97706" stroke="#FFFFFF" stroke-width="1.3"/>
+<rect x="838.30" y="327.08" width="7.6" height="7.6" fill="#D97706" stroke="#FFFFFF" stroke-width="1.3"/>
+<rect x="1012.66" y="421.72" width="7.6" height="7.6" fill="#D97706" stroke="#FFFFFF" stroke-width="1.3"/>
+<rect x="1187.01" y="499.62" width="7.6" height="7.6" fill="#D97706" stroke="#FFFFFF" stroke-width="1.3"/>
+<polygon points="493.39,241.07 498.39,246.07 493.39,251.07 488.39,246.07" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="580.57,295.67 585.57,300.67 580.57,305.67 575.57,300.67" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="667.75,350.27 672.75,355.27 667.75,360.27 662.75,355.27" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="754.93,438.54 759.93,443.54 754.93,448.54 749.93,443.54" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="842.10,526.81 847.10,531.81 842.10,536.81 837.10,531.81" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="493.39,810.00 497.99,818.80 488.79,818.80" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="406.22,678.23 410.82,687.03 401.62,687.03" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="319.04,546.83 323.64,555.63 314.44,555.63" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="231.86,415.42 236.46,424.22 227.26,424.22" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="144.68,284.39 149.28,293.19 140.08,293.19" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="1213.46" y="218.22" width="30.0" height="20.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111827" stroke-width="1.6"/>
+<text x="1228.46" y="232.72" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#111827">(1)</text>
+<rect x="1145.11" y="197.36" width="30.0" height="20.0" rx="5" ry="5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="1160.11" y="211.86" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2563EB">(2)</text>
+<rect x="1075.64" y="170.25" width="30.0" height="20.0" rx="5" ry="5" fill="#FFFFFF" stroke="#0891B2" stroke-width="1.6"/>
+<text x="1090.64" y="184.75" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0891B2">(3)</text>
+<rect x="1213.46" y="287.40" width="30.0" height="20.0" rx="5" ry="5" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.6"/>
+<text x="1228.46" y="301.90" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#16A34A">(4)</text>
+<rect x="1213.46" y="346.14" width="30.0" height="20.0" rx="5" ry="5" fill="#FFFFFF" stroke="#65A30D" stroke-width="1.6"/>
+<text x="1228.46" y="360.64" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#65A30D">(5)</text>
+<rect x="1213.46" y="484.15" width="30.0" height="20.0" rx="5" ry="5" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+<text x="1228.46" y="498.65" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#D97706">(6)</text>
+<rect x="827.10" y="547.76" width="30.0" height="20.0" rx="5" ry="5" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.6"/>
+<text x="842.10" y="562.26" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#DC2626">(7)</text>
+<rect x="129.68" y="247.07" width="30.0" height="20.0" rx="5" ry="5" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="144.68" y="261.57" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#7C3AED">(8)</text>
+<rect x="908.0" y="554.3" width="416.8" height="236.4" rx="6" ry="6" fill="#FFFFFF" fill-opacity="0.96" stroke="#6B7280" stroke-width="1.3"/>
+<text x="922.0" y="576.3" font-size="13" font-weight="bold" fill="#111827">CHÚ THÍCH CÁC ĐƯỜNG ĐẶC TÍNH</text>
+<line x1="920.0" y1="584.3" x2="1312.8" y2="584.3" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="924.0" y1="599.3" x2="954.0" y2="599.3" stroke="#111827" stroke-width="2.6"/>
+<circle cx="939.0" cy="599.3" r="3.6" fill="#111827" stroke="#FFFFFF" stroke-width="1"/>
+<text x="964.0" y="603.3" font-size="12" fill="#1F2937">(1) ĐTC tự nhiên (Uư=220V, Ukt=200V)</text>
+<line x1="924.0" y1="620.8" x2="954.0" y2="620.8" stroke="#2563EB" stroke-width="2.2"/>
+<rect x="935.7" y="617.5" width="6.6" height="6.6" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<text x="964.0" y="624.8" font-size="12" fill="#1F2937">(2) Giảm từ thông (Ukt = 180 V)</text>
+<line x1="924.0" y1="642.3" x2="954.0" y2="642.3" stroke="#0891B2" stroke-width="2.2"/>
+<polygon points="939.0,637.9 943.4,642.3 939.0,646.7 934.6,642.3" fill="#0891B2" stroke="#FFFFFF" stroke-width="1"/>
+<text x="964.0" y="646.3" font-size="12" fill="#1F2937">(3) Giảm từ thông (Ukt = 160 V)</text>
+<line x1="924.0" y1="663.8" x2="954.0" y2="663.8" stroke="#16A34A" stroke-width="2.2"/>
+<polygon points="939.0,659.4 943.0,667.1 935.0,667.1" fill="#16A34A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="964.0" y="667.8" font-size="12" fill="#1F2937">(4) Giảm Uư (Uư = 180 V)</text>
+<line x1="924.0" y1="685.3" x2="954.0" y2="685.3" stroke="#65A30D" stroke-width="2.2"/>
+<circle cx="939.0" cy="685.3" r="3.6" fill="#65A30D" stroke="#FFFFFF" stroke-width="1"/>
+<text x="964.0" y="689.3" font-size="12" fill="#1F2937">(5) Giảm Uư (Uư = 160 V)</text>
+<line x1="924.0" y1="706.8" x2="954.0" y2="706.8" stroke="#D97706" stroke-width="2.3"/>
+<rect x="935.7" y="703.5" width="6.6" height="6.6" fill="#D97706" stroke="#FFFFFF" stroke-width="1"/>
+<text x="964.0" y="710.8" font-size="12" fill="#1F2937">(6) Biến trở (R1 = 8 Ω)</text>
+<line x1="924.0" y1="728.3" x2="954.0" y2="728.3" stroke="#DC2626" stroke-width="2.3"/>
+<polygon points="939.0,723.9 943.4,728.3 939.0,732.7 934.6,728.3" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<text x="964.0" y="732.3" font-size="12" fill="#1F2937">(7) Biến trở (R1 + R2 = 21 Ω)</text>
+<line x1="924.0" y1="749.8" x2="954.0" y2="749.8" stroke="#7C3AED" stroke-width="2.5"/>
+<polygon points="939.0,745.4 943.0,753.1 935.0,753.1" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+<text x="964.0" y="753.8" font-size="12" fill="#1F2937">(8) Hãm động năng KTĐL (Rh = 30 Ω)</text>
+<text x="922.0" y="780.7" font-size="11" font-style="italic" fill="#6B7280">Ghi chú: Điểm dấu là số liệu đo; đường thẳng là đặc tính hồi quy (OLS).</text>
+<text x="700.0" y="880.0" text-anchor="middle" font-size="13.5" font-style="italic" font-family="Times New Roman,serif" fill="#1F2937">Hình 1.1. Họ đường đặc tính cơ thực nghiệm ω = f(M) của động cơ điện một chiều M1 (Buổi 1).</text>
+</svg>
